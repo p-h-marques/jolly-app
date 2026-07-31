@@ -9,6 +9,8 @@ Show Explorer — a small app for browsing TV shows using the free, public [TVMa
   - [01_objective.md](docs/01_objective.md) — assignment brief
   - [02_tv_maze_api.md](docs/02_tv_maze_api.md) — TVMaze API endpoints used, with example responses
   - `03_wireframes.png` — wireframes for the three screens (list, detail, favorites)
+  - [04_tech_decisions.md](docs/04_tech_decisions.md) — technical decisions made before starting development
+  - [05_roadmap.md](docs/05_roadmap.md) — high-level development roadmap
 
 ## Features
 
