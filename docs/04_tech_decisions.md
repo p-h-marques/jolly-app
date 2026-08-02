@@ -1,6 +1,6 @@
 # Tech Decisions
 
-Technical decisions made before starting development, on top of the stack already chosen (React Native, Expo, TypeScript, Biome, React Native Reusables).
+Technical decisions made before starting development, on top of the stack already chosen (React Native, Expo, TypeScript, Biome).
 
 ## Base stack
 
@@ -19,10 +19,6 @@ Static typing across the app, including the API response shapes (which differ be
 ### [Biome](https://biomejs.dev/)
 
 Single tool for linting and formatting, replacing the usual ESLint + Prettier combo.
-
-### [React Native Reusables](https://reactnativereusables.com/docs)
-
-Component library (shadcn/ui ported to React Native, built on top of NativeWind) used for the UI pieces — buttons, badges, inputs, etc.
 
 ## Decisions
 

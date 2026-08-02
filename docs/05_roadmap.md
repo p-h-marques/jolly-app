@@ -4,7 +4,7 @@ High-level plan, based on [01_objective.md](01_objective.md) and [04_tech_decisi
 
 ## 1. Project setup
 
-Expo + TypeScript + Biome + React Native Reusables scaffolding, Expo Router base structure (tabs: List/Favorites), API client base config.
+Expo + TypeScript + Biome scaffolding, Expo Router base structure (tabs: List/Favorites), API client base config.
 
 ## 2. List view
 
