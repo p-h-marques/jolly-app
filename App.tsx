@@ -3,7 +3,7 @@ import { StyleSheet, Text, View } from 'react-native';
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Hello world! How are u doin?</Text>
+      <Text>Hello world! How are u doin???</Text>
     </View>
   );
 }
